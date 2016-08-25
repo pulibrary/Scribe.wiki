@@ -25,7 +25,7 @@ As with the Finding Aids example above, the Object ID is found in the PUDL item 
 
 ## Step 3:
 Running the above should have generated two CSV files with filenames that correspond to the item ids in your local Scripto directory.  Upload the Item file first to the following URL (dev server given for testing purposes), selecting the Item option:
-http://libphp-dev.princeton.edu/scribe/admin/csv-import
+http://transcribe.princeton.edu/scribe/admin/csv-import
 
 Then upload the Files CSV file to the same form (selecting the File option).
 
