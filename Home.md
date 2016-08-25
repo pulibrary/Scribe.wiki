@@ -44,5 +44,5 @@ mysql -u trans_omeka -p
 use trans_omeka;
 select id from elements where name='Weight';
 ```
-The number returned by that query is the ElementID you want to use.
+The number returned by that query is the ElementID you want to use.  Unless the database changes, the ElementID will be consistent for all items on this server.  This lookup only needs to be done once.
 
