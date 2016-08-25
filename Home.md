@@ -32,16 +32,16 @@ Then upload the Files CSV file to the same form (selecting the File option).
 ## Step 4: 
 The files should be imported, but they will show up out of order.  To rectify this, you must log into the server and run the following script using the Omeka ItemID and ElementID as the arguments:
 ```
-cd /var/www/html/scribe/plugins/Scripto/
+cd /my_omeka_install_path/plugins/Scripto/
 php update_order.php {itemID} {elementID}
 ```
-To obtain the ItemID, you can grab it from the Omeka URL (public or admin). For example, the following would have an ItemID of 38: http://libphp-dev.princeton.edu/scribe/items/show/38
+To obtain the ItemID, you can grab it from the Omeka URL (public or admin). For example, the following would have an ItemID of 38: http://transcribe.princeton.edu/items/show/38
 
 To obtain the ElementID, you must look in the database like this:
 ```
-mysql -u trans_omeka -p
+mysql -u my_omeka_db_user -p
 #Enter password
-use trans_omeka;
+use my_omeka_db;
 select id from elements where name='Weight';
 ```
 The number returned by that query is the ElementID you want to use.  Unless the database changes, the ElementID will be consistent for all items on this server.  This lookup only needs to be done once.
